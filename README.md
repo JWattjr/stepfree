@@ -11,7 +11,8 @@ StepFree is a historical review application for evaluating step-free station jou
 - GenLayer Explorer Contract: https://explorer-studio.genlayer.com/address/0x9135fA6F7658533764BbA9fF2300c22599D86eA0
 - Final ruling: revision 2 supersedes contributor proposal revision 1. An independently signed challenge corrected the claim about the P10 service lift. The ruling identified the main passenger lift as the only affected candidate.
 - Final adjudication receipt: https://explorer-studio.genlayer.com/tx/0xb9b46fc32880693cce7f1a7ce0ff342d6487f6bfd5cb9661b769776d5cab0f39
-- Hosted replay: https://stepfree-liverpool-replay-2026-mvmfci9r7-wattxs-projects.vercel.app/
+- [Open the live replay](https://stepfree-liverpool-replay-2026.vercel.app/) without a wallet. Select **Baseline → Proposal → Ruling** to see why the route changes.
+- [Reviewer walkthrough](evidence/reviewer-walkthrough.md) · [Proof manifest](evidence/proof-manifest.json) · [Portal submission draft](evidence/portal-draft.md)
 
 The app fails closed: it must not mark a journey as available unless every connection in the route has affirmative support. Missing or insufficient evidence produces `UNKNOWN`, and unresolved adjudication remains pending.
 

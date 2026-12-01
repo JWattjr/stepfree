@@ -9,6 +9,6 @@
 5. Compare the concourse-to-exit journey. The P10 service lift remains supported. The notice specifically documents that direction during the works.
 6. Open the verified Studio Explorer address and the final transaction from the proof manifest. Compare the state JSON with the app and the read-only integration command in the README.
 
-- Hosted replay: https://stepfree-liverpool-replay-2026-mvmfci9r7-wattxs-projects.vercel.app/
+- Hosted replay: https://stepfree-liverpool-replay-2026.vercel.app/
 - Verified GenLayer Explorer Contract: https://explorer-studio.genlayer.com/address/0x9135fA6F7658533764BbA9fF2300c22599D86eA0
 - Final adjudication: https://explorer-studio.genlayer.com/tx/0xb9b46fc32880693cce7f1a7ce0ff342d6487f6bfd5cb9661b769776d5cab0f39

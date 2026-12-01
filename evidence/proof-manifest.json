@@ -38,18 +38,21 @@
   "evidenceVersion": "cf37d2a7d28955ba6acafaea1ab55ce919745c98bbc5424a4142a331e581bdf2",
   "deployedSource": {
     "path": "contracts/stepfree.py",
+    "repositoryUrl": "https://github.com/JWattjr/stepfree",
+    "sourceCommit": "7367264b497c6df89745f4caa65e2dddce45ab8b",
+    "sourceUrl": "https://github.com/JWattjr/stepfree/blob/7367264b497c6df89745f4caa65e2dddce45ab8b/contracts/stepfree.py",
     "sha256": "1cad79e33372a91235994a031bedaeef23878d39a17ee2392e8049f5520b8e49",
     "verification": "Lint and schema passed. Nine direct tests passed. The official notice parser was verified locally and finalized by StudioNet consensus."
   },
   "currentDeploymentIntegration": "Read-only SDK assertions matched both final routes, the successful P10 challenge, the frozen evidence versions and the exclusive replay-end guard. See scripts/verify-studionet.mjs.",
   "hostedReview": {
-    "url": "https://stepfree-liverpool-replay-2026-mvmfci9r7-wattxs-projects.vercel.app/",
-    "deployment": "dpl_Fuk72BrA6Do4rE2GuWhwvj17uA4s",
+    "url": "https://stepfree-liverpool-replay-2026.vercel.app/",
+    "deployment": "dpl_2hUc59Bm43FfP3FGwZX7dz8LZ1CL",
     "mode": "Finalized StudioNet replay with optional wallet actions",
-    "vercelTarget": "Preview",
-    "firstDeploymentAlias": "https://stepfree-liverpool-replay-2026.vercel.app/",
+    "vercelTarget": "Production",
+    "verifiedPreview": "https://stepfree-liverpool-replay-2026-mvmfci9r7-wattxs-projects.vercel.app/",
     "signedOutVerified": true,
-    "browserCheck": "Live StudioNet read at 1280 and 390 pixels. Both widths show the same four ordered reroute stops and the same P10 comparison. No horizontal overflow at 390 pixels."
+    "browserCheck": "The public production URL showed a live StudioNet read, finalized ruling 2, the supported P10 correction and the Broadgate reroute without a wallet. The verified preview showed the same four ordered reroute stops and P10 comparison at 1280 and 390 pixels, with no horizontal overflow at 390 pixels."
   },
   "sources": [
     "https://www.networkrailmediacentre.co.uk/news/london-liverpool-street-lift-refurbishment-to-improve-reliability",

@@ -1,6 +1,6 @@
 # Portal submission draft (not submitted)
 
-**Submission status:** The live Portal form requires GitHub Repository evidence. The project source is currently local. Add a reviewer-accessible repository URL before submitting.
+**Submission status:** The required GitHub Repository evidence is public and the pinned source file matches the deployed contract digest.
 
 - **Project:** StepFree
 - **Category:** Builder → Projects
@@ -17,8 +17,9 @@
 - **GenLayer Explorer Contract (initial deployment):** https://explorer-studio.genlayer.com/address/0x55d498b40132a0Da05FA4e5d443C1D7A2bCf5873
 - **Source evidence:** Network Rail lift refurbishment notice and Liverpool Street station map (URLs in `evidence/proof-manifest.json`).
 - **Transaction evidence:** deployment, proposal, challenge, and adjudication links in `evidence/proof-manifest.json`.
-- **Hosted replay:** https://stepfree-liverpool-replay-2026-mvmfci9r7-wattxs-projects.vercel.app/
-- **Required GitHub Repository evidence:** Pending a reviewer-accessible repository URL.
+- **Website / hosted replay:** https://stepfree-liverpool-replay-2026.vercel.app/
+- **GitHub Repository evidence:** https://github.com/JWattjr/stepfree
+- **Pinned contract source:** https://github.com/JWattjr/stepfree/blob/7367264b497c6df89745f4caa65e2dddce45ab8b/contracts/stepfree.py
 - **Verified result:** StudioNet finalized ruling 2. The main passenger lift is the only affected candidate. The eastbound platform journey reaches the main concourse via Broadgate exit and the lifts beside Kiehl’s. The comparison journey uses the P10 service lift, whose inclusion in the proposed outage scope was successfully challenged.
 - **Contract source revision:** SHA-256 `1cad79e33372a91235994a031bedaeef23878d39a17ee2392e8049f5520b8e49` for `contracts/stepfree.py`.
 - **Decisive transaction:** https://explorer-studio.genlayer.com/tx/0xb9b46fc32880693cce7f1a7ce0ff342d6487f6bfd5cb9661b769776d5cab0f39
@@ -35,3 +36,7 @@
 StudioNet shows finalized ruling 2 and a supported P10 correction. Only the main passenger lift is affected. The eastbound platform journey reaches the main concourse via Broadgate exit and the lifts beside Kiehl’s. The comparison journey still uses the P10 service lift.
 
 Use the GenLayer Explorer Contract type for each address row. Add the final adjudication, hosted replay, source revision, and official records as separate evidence.
+
+## What the evidence establishes
+
+The deployed contract fetches Network Rail’s notice on StudioNet. Validators apply the same passage and phrase checks to four named connections and compare their outputs using strict equality. Deterministic code then recomputes both journeys. The release demonstrates one dated case. The direct tests exercise ambiguous evidence, missing routes, stairs and repeat challenges with controlled inputs. The digests identify the normalized evidence and authored graph. See the [source provenance](provenance.md) for their scope.
