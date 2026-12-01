@@ -1,0 +1,17 @@
+{"stage":"start","chainId":61999,"sourceSha256":"1cad79e33372a91235994a031bedaeef23878d39a17ee2392e8049f5520b8e49","proposer":"0xf4b889c600df6086B7bFC966f973dC4220d26672","challenger":"0xA2B5c6C83e7212190a4e2B7203a816f5868ccd20","utc":"2026-12-01T12:24:16.547Z"}
+{"stage":"faucet","address":"0xf4b889c600df6086B7bFC966f973dC4220d26672","balance":"10","utc":"2026-12-01T12:24:17.511Z"}
+{"stage":"faucet","address":"0xA2B5c6C83e7212190a4e2B7203a816f5868ccd20","balance":"10","utc":"2026-12-01T12:24:18.447Z"}
+{"stage":"deploy","state":"before-submit","address":"0xf4b889c600df6086B7bFC966f973dC4220d26672","nonce":0,"utc":"2026-12-01T12:24:19.375Z"}
+{"stage":"deploy","state":"submitted","hash":"0x7d9f067cd88166a5ad252c84f26be2bff3d98bfbbc728d977b0591f3c258520f","utc":"2026-12-01T12:24:22.595Z"}
+{"stage":"deploy","hash":"0x7d9f067cd88166a5ad252c84f26be2bff3d98bfbbc728d977b0591f3c258520f","status":"ACCEPTED","lifecycle":{"state":"decided","outcome":"accepted"},"execution":"FINISHED_WITH_RETURN","utc":"2026-12-01T12:24:31.752Z"}
+{"stage":"contract","address":"0x9135fA6F7658533764BbA9fF2300c22599D86eA0","explorer":"https://explorer-studio.genlayer.com/address/0x9135fA6F7658533764BbA9fF2300c22599D86eA0","utc":"2026-12-01T12:24:31.757Z"}
+{"stage":"propose_interpretation","state":"before-submit","address":"0xf4b889c600df6086B7bFC966f973dC4220d26672","nonce":1,"utc":"2026-12-01T12:24:33.860Z"}
+{"stage":"propose_interpretation","state":"submitted","hash":"0xc76ca9557d5246ac7899a7ac2e19b0f054e9bbd609a32c5ec783b3e1cd931374","utc":"2026-12-01T12:24:37.755Z"}
+{"stage":"propose_interpretation","hash":"0xc76ca9557d5246ac7899a7ac2e19b0f054e9bbd609a32c5ec783b3e1cd931374","status":"ACCEPTED","lifecycle":{"state":"decided","outcome":"accepted"},"execution":"FINISHED_WITH_RETURN","utc":"2026-12-01T12:24:46.200Z"}
+{"stage":"challenge_interpretation","state":"before-submit","address":"0xA2B5c6C83e7212190a4e2B7203a816f5868ccd20","nonce":0,"utc":"2026-12-01T12:24:48.322Z"}
+{"stage":"challenge_interpretation","state":"submitted","hash":"0x45be5a5a38b33d98e87a0c6d2e69baaabcce7990955987710f37f855571448c5","utc":"2026-12-01T12:24:51.613Z"}
+{"stage":"challenge_interpretation","hash":"0x45be5a5a38b33d98e87a0c6d2e69baaabcce7990955987710f37f855571448c5","status":"ACCEPTED","lifecycle":{"state":"decided","outcome":"accepted"},"execution":"FINISHED_WITH_RETURN","utc":"2026-12-01T12:24:59.203Z"}
+{"stage":"advance_adjudication","state":"before-submit","address":"0xf4b889c600df6086B7bFC966f973dC4220d26672","nonce":2,"utc":"2026-12-01T12:25:02.490Z"}
+{"stage":"advance_adjudication","state":"submitted","hash":"0xb9b46fc32880693cce7f1a7ce0ff342d6487f6bfd5cb9661b769776d5cab0f39","utc":"2026-12-01T12:25:07.286Z"}
+{"stage":"advance_adjudication","hash":"0xb9b46fc32880693cce7f1a7ce0ff342d6487f6bfd5cb9661b769776d5cab0f39","status":"ACCEPTED","lifecycle":{"state":"decided","outcome":"accepted"},"execution":"FINISHED_WITH_RETURN","utc":"2026-12-01T12:25:15.908Z"}
+{"stage":"adjudication-finalized","hash":"0xb9b46fc32880693cce7f1a7ce0ff342d6487f6bfd5cb9661b769776d5cab0f39","status":"FINALIZED","lifecycle":{"state":"finalized","outcome":"accepted"},"execution":"FINISHED_WITH_RETURN","utc":"2026-12-01T12:25:43.135Z"}

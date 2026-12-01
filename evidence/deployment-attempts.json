@@ -1,0 +1,108 @@
+{
+  "network": "studionet",
+  "chainId": 61999,
+  "attempts": [
+    {
+      "kind": "deploy",
+      "contract": "contracts/stepfree.py",
+      "evmTransactionHash": "0xcacfadcdca6f6ef62aebd16a47811242aed07690238f35c84027f1fe37050ed7",
+      "cliOutcome": "EVM transaction reverted during submission; RPC eth_getTransactionReceipt confirms block 0, status 0, gas used 0, no logs, and contractAddress null; no contract was committed",
+      "verified": false
+    },
+    {
+      "kind": "deploy",
+      "contract": "contracts/stepfree.py",
+      "genlayerTransactionHash": "0x82d73e8dbad773ed45f7e9dc212b669dae1e0a58aef547f7751a6128a9239b9b",
+      "cliVersion": "0.40.3",
+      "network": "studionet",
+      "contractAddress": "0x55d498b40132a0Da05FA4e5d443C1D7A2bCf5873",
+      "explorerContractUrl": "https://explorer-studio.genlayer.com/address/0x55d498b40132a0Da05FA4e5d443C1D7A2bCf5873",
+      "status": "FINALIZED; SUCCESS; ACCEPTED by 5 validators",
+      "explorerVerified": true
+    },
+    {
+      "kind": "write-simulation",
+      "contractAddress": "0x55d498b40132a0Da05FA4e5d443C1D7A2bCf5873",
+      "method": "propose_interpretation",
+      "cliOutcome": "Fee-estimation simulation failed before broadcast because CLI parsed a JSON-array argument as an array while the method expected a JSON string; no transaction hash was returned and no transaction was broadcast. Corrected by using four typed boolean flags in the contract and client.",
+      "broadcast": false,
+      "verified": false
+    },
+    {
+      "kind": "deploy",
+      "contract": "contracts/stepfree.py",
+      "genlayerTransactionHash": "0x86956516498a7b2d4dd6c3bf24390ef99791aece90ce9ac5e51e847c4ba7034c",
+      "cliVersion": "0.40.3",
+      "network": "studionet",
+      "contractAddress": "0x81A57D481b2d3F8191899a7F018AfA860a6CA234",
+      "explorerContractUrl": "https://explorer-studio.genlayer.com/address/0x81A57D481b2d3F8191899a7F018AfA860a6CA234",
+      "status": "ACCEPTED; GENVM SUCCESS",
+      "explorerVerified": true
+    },
+    {
+      "kind": "write",
+      "contractAddress": "0x81A57D481b2d3F8191899a7F018AfA860a6CA234",
+      "method": "propose_interpretation",
+      "genlayerTransactionHash": "0x24f624b430478032c6a53e7bdc0fc50d6e6a67426cd2685bd00c76bd3d1cdc72",
+      "proposalRevision": 1,
+      "status": "ACCEPTED; write successfully executed"
+    },
+    {
+      "kind": "write",
+      "contractAddress": "0x81A57D481b2d3F8191899a7F018AfA860a6CA234",
+      "method": "challenge_interpretation",
+      "genlayerTransactionHash": "0x08f7e879a23742e70b6cfb43870fca49619d81f5402822adcd5c270fd619e38f",
+      "challengeId": "challenge-1-P10_SERVICE_LIFT",
+      "targetRevision": 1,
+      "status": "ACCEPTED; write successfully executed"
+    },
+    {
+      "kind": "write",
+      "contractAddress": "0x81A57D481b2d3F8191899a7F018AfA860a6CA234",
+      "method": "advance_adjudication",
+      "genlayerTransactionHash": "0x2ce5a58ab296ff3f1f73e3bdba16de16a3dbd4a143f219b9b8ec36e11eb9e3a0",
+      "proposalRevision": 1,
+      "status": "FINALIZED; UNDETERMINED; leader FINISHED_WITH_RETURN; validator votes AGREE=1, DISAGREE=3, IDLE=1",
+      "stateAfterReceipt": "CHALLENGED; rulingRevision=0; proposalRevision=1",
+      "traceUnavailable": "CLI trace RPC method gen_dbg_traceTransaction is not exposed by the current StudioNet RPC"
+    },
+    {
+      "kind": "deploy",
+      "contract": "contracts/stepfree.py",
+      "genlayerTransactionHash": "0x91d92433800a4059cfa40431484fd166a8a3299c0913b29e44290d75a6ff6ff7",
+      "cliVersion": "0.40.3",
+      "network": "studionet",
+      "contractAddress": "0x01A329c872da926E99aBC607480827Da47bC3e1c",
+      "explorerContractUrl": "https://explorer-studio.genlayer.com/address/0x01A329c872da926E99aBC607480827Da47bC3e1c",
+      "status": "ACCEPTED; GENVM SUCCESS",
+      "explorerVerified": true
+    },
+    {
+      "kind": "write",
+      "contractAddress": "0x01A329c872da926E99aBC607480827Da47bC3e1c",
+      "method": "propose_interpretation",
+      "genlayerTransactionHash": "0x5959f4bdb0d2396793bb3740430821ba12dde7e0a7c5bdcd8274e76c9983942f",
+      "proposalRevision": 1,
+      "status": "ACCEPTED; write successfully executed"
+    },
+    {
+      "kind": "write",
+      "contractAddress": "0x01A329c872da926E99aBC607480827Da47bC3e1c",
+      "method": "challenge_interpretation",
+      "genlayerTransactionHash": "0xaa758002e102c9bd5ea96de2ca878959168d46bf6ec5e28d28248e34f1a37bfa",
+      "challengeId": "challenge-1-P10_SERVICE_LIFT",
+      "targetRevision": 1,
+      "status": "ACCEPTED; write successfully executed"
+    },
+    {
+      "kind": "write",
+      "contractAddress": "0x01A329c872da926E99aBC607480827Da47bC3e1c",
+      "method": "advance_adjudication",
+      "genlayerTransactionHash": "0xb9e4ac7ad1afbe01a52f3aaf2ef8620d33617217d943e22fa0b7de7c2714a25e",
+      "proposalRevision": 1,
+      "status": "FINALIZED; UNDETERMINED; validator votes AGREE=1, DISAGREE=3, IDLE=1",
+      "stateAfterReceipt": "CHALLENGED; rulingRevision=0; proposalRevision=1",
+      "traceUnavailable": "CLI trace RPC method gen_dbg_traceTransaction is not exposed by the current StudioNet RPC"
+    }
+  ]
+}

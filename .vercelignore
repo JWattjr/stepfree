@@ -1,0 +1,12 @@
+.git/
+.impeccable/
+.pytest_cache/
+.vercel/
+artifacts/
+contracts/
+dist/
+evidence/
+node_modules/
+scripts/
+tests/
+.env*

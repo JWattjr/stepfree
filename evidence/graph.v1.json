@@ -1,0 +1,35 @@
+{
+  "caseId": "LST-LIFT-REFURB-2026",
+  "graphVersion": "stepfree-liverpool-street-graph-v1",
+  "graphAuthorship": "Authored for this replay from cited Network Rail textual route directions and the station map; not agency-issued topology.",
+  "nodes": [
+    {"id": "MAIN_CONCOURSE", "label": "Mainline station main concourse", "kind": "concourse"},
+    {"id": "UPPER_LEVEL", "label": "Upper level", "kind": "concourse"},
+    {"id": "EL_PLATFORMS", "label": "Elizabeth line platforms", "kind": "platform"},
+    {"id": "EB_CIRCLE_HC", "label": "Eastbound Circle / Hammersmith & City platforms", "kind": "platform"},
+    {"id": "STATION_EXTERIOR", "label": "Station exit / outside", "kind": "entrance"},
+    {"id": "BROADGATE_EXIT", "label": "Broadgate exit", "kind": "connection"},
+    {"id": "P10_SERVICE_LIFT", "label": "Service lift at the back of platform 10", "kind": "connection"},
+    {"id": "PRET_LIFTS", "label": "Broadgate lifts beside Pret", "kind": "connection"},
+    {"id": "KIEHLS_LIFTS", "label": "Broadgate lifts beside Kiehl’s", "kind": "connection"}
+  ],
+  "candidateConnections": [
+    {"id": "MAIN_PASSENGER_LIFT", "label": "Main passenger lift", "candidate": true, "sourcePassageIds": ["N_SCOPE", "N_OUTAGE"]},
+    {"id": "P10_SERVICE_LIFT", "label": "Platform 10 service lift", "candidate": true, "sourcePassageIds": ["N_P10_ALTERNATIVE"]},
+    {"id": "BROADGATE_PRET_LIFTS", "label": "Broadgate / Pret lifts", "candidate": true, "sourcePassageIds": ["N_PRET_ALTERNATIVE", "N_BROADGATE_ENTRY"]},
+    {"id": "BROADGATE_KIEHLS_LIFTS", "label": "Broadgate / Kiehl’s lifts", "candidate": true, "sourcePassageIds": ["N_BROADGATE_RETURN"]}
+  ],
+  "edges": [
+    {"id": "MAIN_TO_UPPER", "from": "MAIN_CONCOURSE", "to": "UPPER_LEVEL", "connectionId": "MAIN_PASSENGER_LIFT", "directionality": "both", "baseline": "SUPPORTED", "sourcePassageIds": ["N_SCOPE"]},
+    {"id": "MAIN_TO_EL", "from": "MAIN_CONCOURSE", "to": "EL_PLATFORMS", "connectionId": "MAIN_PASSENGER_LIFT", "directionality": "both", "baseline": "SUPPORTED", "sourcePassageIds": ["N_SCOPE"]},
+    {"id": "MAIN_TO_EB_CIRCLE_HC", "from": "MAIN_CONCOURSE", "to": "EB_CIRCLE_HC", "connectionId": "MAIN_PASSENGER_LIFT", "directionality": "both", "baseline": "SUPPORTED", "sourcePassageIds": ["N_SCOPE"]},
+    {"id": "MAIN_TO_EXTERIOR_P10", "from": "MAIN_CONCOURSE", "to": "STATION_EXTERIOR", "via": ["P10_SERVICE_LIFT"], "connectionId": "P10_SERVICE_LIFT", "directionality": "both", "baseline": "SUPPORTED", "sourcePassageIds": ["N_P10_ALTERNATIVE", "N_P10_ENTRY"]},
+    {"id": "MAIN_TO_EXTERIOR_PRET", "from": "MAIN_CONCOURSE", "to": "STATION_EXTERIOR", "via": ["PRET_LIFTS"], "connectionId": "BROADGATE_PRET_LIFTS", "directionality": "outbound", "baseline": "SUPPORTED", "sourcePassageIds": ["N_PRET_ALTERNATIVE"]},
+    {"id": "EL_TO_BROADGATE_EXIT", "from": "EL_PLATFORMS", "to": "BROADGATE_EXIT", "connectionId": "BROADGATE_KIEHLS_LIFTS", "directionality": "outbound", "baseline": "SUPPORTED", "sourcePassageIds": ["N_BROADGATE_RETURN"]},
+    {"id": "EB_TO_BROADGATE_EXIT", "from": "EB_CIRCLE_HC", "to": "BROADGATE_EXIT", "connectionId": "BROADGATE_KIEHLS_LIFTS", "directionality": "outbound", "baseline": "SUPPORTED", "sourcePassageIds": ["N_BROADGATE_RETURN"]},
+    {"id": "BROADGATE_EXIT_TO_MAIN", "from": "BROADGATE_EXIT", "to": "MAIN_CONCOURSE", "via": ["KIEHLS_LIFTS"], "connectionId": "BROADGATE_KIEHLS_LIFTS", "directionality": "outbound", "baseline": "SUPPORTED", "sourcePassageIds": ["N_BROADGATE_RETURN"]},
+    {"id": "EXTERIOR_TO_EL_PRET", "from": "STATION_EXTERIOR", "to": "EL_PLATFORMS", "via": ["PRET_LIFTS"], "connectionId": "BROADGATE_PRET_LIFTS", "directionality": "inbound", "baseline": "SUPPORTED", "sourcePassageIds": ["N_BROADGATE_ENTRY", "N_PRET_ALTERNATIVE"]},
+    {"id": "EXTERIOR_TO_EB_PRET", "from": "STATION_EXTERIOR", "to": "EB_CIRCLE_HC", "via": ["PRET_LIFTS"], "connectionId": "BROADGATE_PRET_LIFTS", "directionality": "inbound", "baseline": "SUPPORTED", "sourcePassageIds": ["N_BROADGATE_ENTRY", "N_PRET_ALTERNATIVE"]}
+  ],
+  "stairsIncluded": false
+}

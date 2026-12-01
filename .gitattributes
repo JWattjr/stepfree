@@ -1,0 +1,8 @@
+* text=auto eol=lf
+
+# Keep the exact bytes used for the deployment source and evidence digests.
+/contracts/stepfree.py -text
+/evidence/case.v1.json -text
+/evidence/graph.v1.json -text
+/evidence/official-notice-snapshot.md -text
+/evidence/station-map-reference.md -text

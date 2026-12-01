@@ -1,0 +1,144 @@
+{
+  "address": "0x9135fA6F7658533764BbA9fF2300c22599D86eA0",
+  "status": "FINALIZED",
+  "proposalRevision": 1,
+  "rulingRevision": 2,
+  "challenge": {
+    "challenger": "0xA2B5c6C83e7212190a4e2B7203a816f5868ccd20",
+    "claim": "The platform 10 service lift is specifically listed as an exit option during this work, so this candidate connection should not be treated as affected.",
+    "connectionId": "P10_SERVICE_LIFT",
+    "evidenceReference": "notice#N_P10_ALTERNATIVE",
+    "id": "challenge-1-P10_SERVICE_LIFT",
+    "result": "CORRECTION_SUPPORTED",
+    "status": "ADJUDICATED",
+    "targetRevision": 1
+  },
+  "ruling": {
+    "affectedConnectionIds": [
+      "MAIN_PASSENGER_LIFT"
+    ],
+    "candidateResults": [
+      {
+        "connection_id": "MAIN_PASSENGER_LIFT",
+        "passage_id": "N_OUTAGE",
+        "status": "SUPPORTED_IMPACT"
+      },
+      {
+        "connection_id": "P10_SERVICE_LIFT",
+        "passage_id": "N_P10_ALTERNATIVE",
+        "status": "CONTRADICTED_IMPACT"
+      },
+      {
+        "connection_id": "BROADGATE_PRET_LIFTS",
+        "passage_id": "N_PRET_ALTERNATIVE",
+        "status": "CONTRADICTED_IMPACT"
+      },
+      {
+        "connection_id": "BROADGATE_KIEHLS_LIFTS",
+        "passage_id": "N_BROADGATE_RETURN",
+        "status": "CONTRADICTED_IMPACT"
+      }
+    ],
+    "challengeId": "challenge-1-P10_SERVICE_LIFT",
+    "challengeStatus": "CORRECTION_SUPPORTED",
+    "challengedConnectionId": "P10_SERVICE_LIFT",
+    "evidenceVersion": "cf37d2a7d28955ba6acafaea1ab55ce919745c98bbc5424a4142a331e581bdf2",
+    "graphVersion": "stepfree-liverpool-street-graph-v1",
+    "noticeExpectedEnd": "mid-February 2027 (expected; exact date not stated)",
+    "noticeStart": "2026-11-22",
+    "noticeUrl": "https://www.networkrailmediacentre.co.uk/news/london-liverpool-street-lift-refurbishment-to-improve-reliability",
+    "replayAt": "2026-11-25T12:00:00Z",
+    "replayWindowEnd": "2026-11-26T00:00:00Z",
+    "replayWindowStart": "2026-11-25T00:00:00Z",
+    "revision": 2,
+    "status": "FINALIZED",
+    "supersedesProposalRevision": 1,
+    "unknownConnectionIds": []
+  },
+  "journeys": [
+    {
+      "baseline": {
+        "connection_ids": [
+          "MAIN_PASSENGER_LIFT"
+        ],
+        "edge_ids": [
+          "MAIN_TO_EB_CIRCLE_HC"
+        ],
+        "node_ids": [
+          "EB_CIRCLE_HC",
+          "MAIN_CONCOURSE"
+        ],
+        "status": "SUPPORTED_PATH"
+      },
+      "comparison": false,
+      "destination": "MAIN_CONCOURSE",
+      "final": {
+        "connection_ids": [
+          "BROADGATE_KIEHLS_LIFTS",
+          "BROADGATE_KIEHLS_LIFTS"
+        ],
+        "edge_ids": [
+          "EB_TO_BROADGATE_EXIT",
+          "BROADGATE_EXIT_TO_MAIN"
+        ],
+        "node_ids": [
+          "EB_CIRCLE_HC",
+          "BROADGATE_EXIT",
+          "KIEHLS_LIFTS",
+          "MAIN_CONCOURSE"
+        ],
+        "status": "SUPPORTED_PATH"
+      },
+      "id": "PLATFORM_TO_MAIN_CONCOURSE",
+      "label": "Eastbound Circle / Hammersmith & City → main concourse",
+      "origin": "EB_CIRCLE_HC",
+      "proposal": {
+        "connection_ids": [],
+        "edge_ids": [],
+        "node_ids": [],
+        "status": "NO_STEP_FREE_PATH_IN_MODEL"
+      }
+    },
+    {
+      "baseline": {
+        "connection_ids": [
+          "P10_SERVICE_LIFT"
+        ],
+        "edge_ids": [
+          "MAIN_TO_EXTERIOR_P10"
+        ],
+        "node_ids": [
+          "MAIN_CONCOURSE",
+          "P10_SERVICE_LIFT",
+          "STATION_EXTERIOR"
+        ],
+        "status": "SUPPORTED_PATH"
+      },
+      "comparison": true,
+      "destination": "STATION_EXTERIOR",
+      "final": {
+        "connection_ids": [
+          "P10_SERVICE_LIFT"
+        ],
+        "edge_ids": [
+          "MAIN_TO_EXTERIOR_P10"
+        ],
+        "node_ids": [
+          "MAIN_CONCOURSE",
+          "P10_SERVICE_LIFT",
+          "STATION_EXTERIOR"
+        ],
+        "status": "SUPPORTED_PATH"
+      },
+      "id": "MAIN_CONCOURSE_TO_EXIT",
+      "label": "Main concourse → station exit",
+      "origin": "MAIN_CONCOURSE",
+      "proposal": {
+        "connection_ids": [],
+        "edge_ids": [],
+        "node_ids": [],
+        "status": "NO_STEP_FREE_PATH_IN_MODEL"
+      }
+    }
+  ]
+}

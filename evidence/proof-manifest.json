@@ -1,0 +1,65 @@
+{
+  "status": "VERIFIED; Portal draft prepared",
+  "caseId": "LST-LIFT-REFURB-2026",
+  "network": "GenLayer StudioNet",
+  "chainId": 61999,
+  "contractAddress": "0x9135fA6F7658533764BbA9fF2300c22599D86eA0",
+  "explorerContractUrl": "https://explorer-studio.genlayer.com/address/0x9135fA6F7658533764BbA9fF2300c22599D86eA0",
+  "evidenceType": "GenLayer Explorer Contract",
+  "explorerVerified": true,
+  "otherVerifiedExplorerContracts": [
+    {
+      "evidenceType": "GenLayer Explorer Contract",
+      "url": "https://explorer-studio.genlayer.com/address/0x01A329c872da926E99aBC607480827Da47bC3e1c",
+      "role": "Earlier deployment with the second undetermined adjudication"
+    },
+    {
+      "evidenceType": "GenLayer Explorer Contract",
+      "url": "https://explorer-studio.genlayer.com/address/0x55d498b40132a0Da05FA4e5d443C1D7A2bCf5873",
+      "role": "Earlier deployment with the original proposal input"
+    },
+    {
+      "evidenceType": "GenLayer Explorer Contract",
+      "url": "https://explorer-studio.genlayer.com/address/0x81A57D481b2d3F8191899a7F018AfA860a6CA234",
+      "role": "Earlier deployment with the first adjudication attempt"
+    }
+  ],
+  "proposalRevision": 1,
+  "challengeId": "challenge-1-P10_SERVICE_LIFT",
+  "rulingRevision": 2,
+  "caseStatus": "FINALIZED",
+  "adjudication": "Correction supported. Only MAIN_PASSENGER_LIFT is affected at the replay instant.",
+  "verifiedState": "evidence/studionet-final-state.json",
+  "submissionJournal": "evidence/studionet-replay.jsonl",
+  "replayAt": "2026-11-25T12:00:00Z",
+  "replayWindow": ["2026-11-25T00:00:00Z", "2026-11-26T00:00:00Z"],
+  "graphVersion": "stepfree-liverpool-street-graph-v1",
+  "graphSha256": "a6e3a978b5d6fddcd5659610a56b9f96c6a1031dbea9457bdd90c52dd3956c6a",
+  "evidenceVersion": "cf37d2a7d28955ba6acafaea1ab55ce919745c98bbc5424a4142a331e581bdf2",
+  "deployedSource": {
+    "path": "contracts/stepfree.py",
+    "sha256": "1cad79e33372a91235994a031bedaeef23878d39a17ee2392e8049f5520b8e49",
+    "verification": "Lint and schema passed. Nine direct tests passed. The official notice parser was verified locally and finalized by StudioNet consensus."
+  },
+  "currentDeploymentIntegration": "Read-only SDK assertions matched both final routes, the successful P10 challenge, the frozen evidence versions and the exclusive replay-end guard. See scripts/verify-studionet.mjs.",
+  "hostedReview": {
+    "url": "https://stepfree-liverpool-replay-2026-mvmfci9r7-wattxs-projects.vercel.app/",
+    "deployment": "dpl_Fuk72BrA6Do4rE2GuWhwvj17uA4s",
+    "mode": "Finalized StudioNet replay with optional wallet actions",
+    "vercelTarget": "Preview",
+    "firstDeploymentAlias": "https://stepfree-liverpool-replay-2026.vercel.app/",
+    "signedOutVerified": true,
+    "browserCheck": "Live StudioNet read at 1280 and 390 pixels. Both widths show the same four ordered reroute stops and the same P10 comparison. No horizontal overflow at 390 pixels."
+  },
+  "sources": [
+    "https://www.networkrailmediacentre.co.uk/news/london-liverpool-street-lift-refurbishment-to-improve-reliability",
+    "https://www.networkrail.co.uk/wp-content/uploads/2024/08/London-Liverpool-Street-Station-Map.pdf"
+  ],
+  "transactions": {
+    "deploy": "https://explorer-studio.genlayer.com/tx/0x7d9f067cd88166a5ad252c84f26be2bff3d98bfbbc728d977b0591f3c258520f",
+    "proposal": "https://explorer-studio.genlayer.com/tx/0xc76ca9557d5246ac7899a7ac2e19b0f054e9bbd609a32c5ec783b3e1cd931374",
+    "challenge": "https://explorer-studio.genlayer.com/tx/0x45be5a5a38b33d98e87a0c6d2e69baaabcce7990955987710f37f855571448c5",
+    "adjudication": "https://explorer-studio.genlayer.com/tx/0xb9b46fc32880693cce7f1a7ce0ff342d6487f6bfd5cb9661b769776d5cab0f39"
+  },
+  "earlierAttempts": "evidence/deployment-attempts.json"
+}

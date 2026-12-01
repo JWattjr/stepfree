@@ -1,0 +1,14 @@
+{
+  "caseId": "LST-LIFT-REFURB-2026",
+  "graphVersion": "stepfree-liverpool-street-graph-v1",
+  "graphSha256": "a6e3a978b5d6fddcd5659610a56b9f96c6a1031dbea9457bdd90c52dd3956c6a",
+  "caseRecordSha256": "2719e5f0d56fc8d55e425896375ce7ed4629a934f11664d1c7134607eee2f619",
+  "evidenceVersion": "cf37d2a7d28955ba6acafaea1ab55ce919745c98bbc5424a4142a331e581bdf2",
+  "sourceSnapshotDigests": {
+    "officialNoticeNormalizedExcerpt": "19dd48f090c6a2f7f767b8116486feb052d0ae0df5a0a836ca0b61494e0874e5",
+    "stationMapNormalizedReference": "3ce938d2e1f2a0b23e44dc4dc1c0c7b98ff53b5d884ca52816ba03f81d9bbf7b"
+  },
+  "digestScope": "Exact SHA-256 of local normalized evidence record files and graph.v1.json bytes; these are not digests of the original remote webpage or PDF bytes.",
+  "replayAt": "2026-11-25T12:00:00Z",
+  "sourceAccess": "Browser-confirmed; GenLayer validator retrieval pending semantic probe"
+}

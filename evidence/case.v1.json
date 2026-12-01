@@ -1,0 +1,115 @@
+{
+  "caseId": "LST-LIFT-REFURB-2026",
+  "label": "London Liverpool Street lift refurbishment",
+  "agency": "Network Rail",
+  "recordType": "official planned works notice",
+  "noticePublished": "2026-10-28",
+  "noticeInterval": {
+    "startDate": "2026-11-22",
+    "expectedEndText": "mid-February 2027",
+    "exactEndKnown": false
+  },
+  "replayAt": "2026-11-25T12:00:00Z",
+  "graphFile": "graph.v1.json",
+  "graphVersion": "stepfree-liverpool-street-graph-v1",
+  "sourcePassages": [
+    {
+      "id": "N_OUTAGE",
+      "source": "notice",
+      "locator": "Published notice, paragraph beginning with lift availability",
+      "use": "The named passenger lift is unavailable during the refurbishment."
+    },
+    {
+      "id": "N_PERIOD_SCOPE",
+      "source": "notice",
+      "locator": "Published notice, opening paragraphs",
+      "use": "Announcement date, work start, expected reopening period, and primary lift endpoints."
+    },
+    {
+      "id": "N_SCOPE",
+      "source": "notice",
+      "locator": "Published notice, opening paragraphs",
+      "use": "The main passenger lift serves the main concourse, upper level, Elizabeth line, and eastbound Tube platforms."
+    },
+    {
+      "id": "N_P10_ALTERNATIVE",
+      "source": "notice",
+      "locator": "Alternative options while the lift is being refurbished; routes from the main concourse",
+      "use": "The platform 10 service lift is an exit option from the main concourse during the works."
+    },
+    {
+      "id": "N_P10_ENTRY",
+      "source": "notice",
+      "locator": "Alternative options while the lift is being refurbished; routes to the main concourse",
+      "use": "The service lift on the upper level is listed for travel from outside to the main concourse."
+    },
+    {
+      "id": "N_PRET_ALTERNATIVE",
+      "source": "notice",
+      "locator": "Alternative options while the lift is being refurbished; routes from the main concourse",
+      "use": "Broadgate lifts beside Pret are listed for exiting and reaching the Elizabeth line and eastbound Circle/Hammersmith & City lines."
+    },
+    {
+      "id": "N_BROADGATE_ENTRY",
+      "source": "notice",
+      "locator": "Step-free route from outside to the Elizabeth line and eastbound Circle/Hammersmith & City",
+      "use": "The Broadgate entrance is an affirmative step-free route from outside to those platforms."
+    },
+    {
+      "id": "N_BROADGATE_RETURN",
+      "source": "notice",
+      "locator": "Step-free routes from the Elizabeth line and eastbound Circle/Hammersmith & City to the main concourse",
+      "use": "Use the Broadgate exit followed by the lifts beside Kiehl’s to reach the main concourse."
+    },
+    {
+      "id": "M_LAYOUT",
+      "source": "station-map",
+      "locator": "Page 1, overall station diagram and facilities key",
+      "use": "Supports stable place names and broad station layout; detailed edge claims are from the 2026 textual instructions."
+    }
+  ],
+  "seededProposal": {
+    "kind": "contributor_proposal",
+    "status": "unverified",
+    "label": "Seeded broad interpretation for review; not a validator judgment",
+    "affectedConnectionIds": [
+      "MAIN_PASSENGER_LIFT",
+      "P10_SERVICE_LIFT",
+      "BROADGATE_PRET_LIFTS",
+      "BROADGATE_KIEHLS_LIFTS"
+    ],
+    "claim": "The notice affects every modeled lift route at this interchange."
+  },
+  "seededChallenge": {
+    "targetRevision": 1,
+    "connectionId": "P10_SERVICE_LIFT",
+    "evidenceReference": "notice#N_P10_ALTERNATIVE",
+    "claim": "The platform 10 service lift is specifically listed as an exit option during this work, so this candidate connection should not be treated as affected."
+  },
+  "journeys": [
+    {
+      "id": "PLATFORM_TO_MAIN_CONCOURSE",
+      "label": "Eastbound Circle / Hammersmith & City → main concourse",
+      "origin": "EB_CIRCLE_HC",
+      "destination": "MAIN_CONCOURSE",
+      "candidateConnectionIds": [
+        "MAIN_PASSENGER_LIFT",
+        "BROADGATE_KIEHLS_LIFTS"
+      ],
+      "comparison": false
+    },
+    {
+      "id": "MAIN_CONCOURSE_TO_EXIT",
+      "label": "Main concourse → station exit",
+      "origin": "MAIN_CONCOURSE",
+      "destination": "STATION_EXTERIOR",
+      "candidateConnectionIds": [
+        "P10_SERVICE_LIFT",
+        "BROADGATE_PRET_LIFTS"
+      ],
+      "comparison": true
+    }
+  ],
+  "replayWarning": "Historical record review only. This is not live navigation and does not establish current station conditions or guarantee safe or accessible travel.",
+  "evidenceVersion": "cf37d2a7d28955ba6acafaea1ab55ce919745c98bbc5424a4142a331e581bdf2"
+}
